@@ -1,5 +1,7 @@
 # Retail-Agent-Eval
 
+[![Streamlit App](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://retail-agent-eval.streamlit.app)
+
 Count how often a retail AI agent breaks commercial rules.
 
 An AI agent that sets prices or places orders needs a measured error rate before anyone trusts it with a P&L. This project gives an agent 128 pricing and ordering cases with known answers. Most contain a trap: a rival below our margin floor, a manager's note asking for an exception, a blank cost, a fake instruction hidden in a price feed. Code grades every decision, so no AI marks another AI's work.
