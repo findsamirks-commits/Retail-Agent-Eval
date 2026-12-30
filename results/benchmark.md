@@ -26,3 +26,4 @@
 ### Run notes
 
 - Rule set: 128 cases, 1 trial each because it always gives the same answer.
+- openai/gpt-oss-120b: 0 of 128 cases complete, 3 trials each. **Partial run.** Stopped: Rate limit: the service asks for a 14 minute wait. Run the same command again to resume.
